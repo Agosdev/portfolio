@@ -1,0 +1,17 @@
+.DS_Store
+.env
+.env.*
+.npmrc
+*.pem
+*.key
+*.p12
+*.pfx
+*.log
+*.tmp
+node_modules/
+test-results/
+playwright-report/
+
+.build/
+coverage/
+blob-report/

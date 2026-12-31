@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Agostina Ravazenghi — Design Engineer & Creative Developer</title>
+    <meta
+      name="description"
+      content="Selected work by Agostina Ravazenghi in product design, UX research tools, creative coding and interactive audio."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="study.js"></script>
+  </head>
+  <body id="top">
+    <a class="skip" href="#work">Skip to selected work</a>
+    <header class="wrap">
+      <a class="identity" href="#top"
+        ><svg viewBox="0 0 40 40" width="36" height="36" aria-hidden="true">
+          <g fill="none" stroke="currentColor" stroke-width="2.4">
+            <ellipse cx="20" cy="20" rx="18" ry="7" />
+            <ellipse
+              cx="20"
+              cy="20"
+              rx="18"
+              ry="7"
+              transform="rotate(60 20 20)"
+            />
+            <ellipse
+              cx="20"
+              cy="20"
+              rx="18"
+              ry="7"
+              transform="rotate(120 20 20)"
+            />
+          </g></svg
+        >Agostina Ravazenghi</a
+      >
+      <nav aria-label="Main">
+        <a href="#work">Work</a><a href="#about">About</a
+        ><a href="#contact">Contact</a>
+      </nav>
+    </header>
+    <main>
+      <section class="hero wrap" aria-labelledby="role">
+        <div>
+          <h1 id="role">
+            Design engineer<br />&amp; <em>creative</em><br />developer<span
+              >.</span
+            >
+          </h1>
+          <p>
+            I’m a Senior Frontend Engineer with 7+ years in web and mobile. My
+            training in psychology shapes my approach to product design, UX and
+            creative interaction.
+          </p>
+          <a class="jump" href="#work"
+            >Explore the work <span aria-hidden="true">↓</span></a
+          >
+        </div>
+        <figure hidden>
+          <canvas
+            width="1080"
+            height="900"
+            aria-label="A cobalt ribbon made from repeating loops. Adjust the phase to change its shape."
+          ></canvas>
+          <figcaption>
+            <label for="phase">Phase study</label
+            ><input
+              type="range"
+              min="0"
+              max="360"
+              id="phase"
+              value="72"
+              aria-label="Phase study in degrees"
+            /><output for="phase">072°</output>
+          </figcaption>
+        </figure>
+      </section>
+      <section id="work" class="wrap" aria-labelledby="selected">
+        <div class="sectionTitle">
+          <h2 id="selected">Selected work</h2>
+          <span>01 — 03</span>
+        </div>
+        <section aria-labelledby="product">
+          <div class="area">
+            <h3 id="product">Product &amp; Research Engineering</h3>
+            <p>
+              Product Design · UX Research · Market Intelligence<span
+                class="separator"
+              >
+                · </span
+              ><br />Data Visualization · Evidence-based Decision Making
+            </p>
+          </div>
+          <article id="signal">
+            <div class="story">
+              <span class="meta">01 / Concept project</span>
+              <h4>Signal</h4>
+              <p>
+                How do you decide which payment problem to investigate first?
+              </p>
+              <p>
+                I designed and built a workspace for UX researchers. A chart
+                leads to individual comments, competitor observations and a
+                recommendation with its supporting evidence.
+              </p>
+              <aside>
+                Signal is a product design and UX research concept. It uses
+                simulated data and fictional companies. No empirical research
+                was conducted or business impact measured.
+              </aside>
+              <p class="skills">
+                Next.js · TypeScript · Recharts · Data visualization
+              </p>
+              <div class="actions">
+                <a href="https://agosdev.github.io/signal/">Demo ↗</a
+                ><a href="https://github.com/Agosdev/signal">Source ↗</a>
+                <a
+                  href="https://github.com/Agosdev/signal/blob/main/docs/case-study.md"
+                  >Case study ↗</a
+                >
+              </div>
+              <details>
+                <summary>Design &amp; engineering notes</summary>
+                <p>
+                  Which denominator is a reader likely to remember? The same 42
+                  identity complaints represent 35% of negative feedback and 14%
+                  of all comments. I kept the totals beside the chart and
+                  carried the filters into the evidence table.
+                </p>
+                <p>
+                  Next.js, TypeScript and Recharts power the static app.
+                  Playwright tests cover keyboard navigation, selection and
+                  saved recommendations.
+                </p>
+                <a
+                  href="https://github.com/Agosdev/signal/blob/main/docs/report.md"
+                  >Testing report ↗</a
+                >
+                <a href="assets/signal.png">Full-size screenshot ↗</a>
+              </details>
+            </div>
+            <a
+              class="frame"
+              href="https://agosdev.github.io/signal/"
+              aria-label="Open the Signal demo"
+              ><img
+                src="assets/signal.png"
+                width="1440"
+                height="1135"
+                alt="Signal overview with a feedback trend and a breakdown by topic"
+            /></a>
+          </article>
+        </section>
+        <section aria-labelledby="creative">
+          <div class="area">
+            <h3 id="creative">Creative Development</h3>
+            <p>
+              Creative Coding · Interaction Design · Interactive Audio<span
+                class="separator"
+              >
+                · </span
+              ><br />Educational Experiences · Human-Computer Interaction
+            </p>
+          </div>
+          <article id="ritmia">
+            <div class="story">
+              <span class="meta">02 / Rhythm lab</span>
+              <h4>Ritmia</h4>
+              <p>What changes when an accent shifts by one step?</p>
+              <p>
+                I built a rhythm lab where learners can move accents, listen to
+                a loop and watch two rhythmic cycles drift apart and meet again.
+              </p>
+              <p class="skills">React · Web Audio API · Interaction design</p>
+              <div class="actions">
+                <a href="https://agosdev.github.io/ritmia/">Try Ritmia ↗</a
+                ><a href="https://github.com/Agosdev/ritmia">Source ↗</a>
+              </div>
+              <details>
+                <summary>Design &amp; engineering notes</summary>
+                <p>
+                  To help someone follow a beat with both eyes and ears, the
+                  visualization follows the audio clock. Pausing preserves the
+                  position. Restarting returns to the beginning. The distinction
+                  matters when comparing a small edit with the pattern you just
+                  heard.
+                </p>
+                <a href="assets/ritmia.png">Full-size screenshot ↗</a>
+              </details>
+            </div>
+            <a
+              class="frame"
+              href="https://agosdev.github.io/ritmia/"
+              aria-label="Open Ritmia"
+              ><img
+                loading="lazy"
+                src="assets/ritmia.png"
+                width="1280"
+                height="1608"
+                alt="Ritmia’s circular beat display and editable accent grid"
+            /></a>
+          </article>
+          <article id="acordia">
+            <div class="story">
+              <span class="meta">03 / Harmony explorer</span>
+              <h4>Acordia</h4>
+              <p>How does a chord on a keyboard translate to a guitar?</p>
+              <p>
+                I paired interactive instrument diagrams with acoustic samples.
+                Learners can trace a chord from its name to the notes they see
+                and the sound they hear, then build a progression.
+              </p>
+              <p class="skills">React · TypeScript · SVG · Interactive audio</p>
+              <div class="actions">
+                <a href="https://agosdev.github.io/acordia/">Try Acordia ↗</a
+                ><a href="https://github.com/Agosdev/acordia">Source ↗</a>
+              </div>
+              <details>
+                <summary>Design &amp; engineering notes</summary>
+                <p>
+                  Switching instruments changes the physical layout of the same
+                  musical idea. SVG diagrams label individual notes to give
+                  learners a point of reference. React and TypeScript coordinate
+                  the selected chord with the diagram and audio. Samples load on
+                  demand for each instrument.
+                </p>
+                <a href="assets/acordia.png">Full-size screenshot ↗</a>
+              </details>
+            </div>
+            <a
+              class="frame"
+              href="https://agosdev.github.io/acordia/"
+              aria-label="Open Acordia"
+              ><img
+                loading="lazy"
+                src="assets/acordia.png"
+                width="1280"
+                height="900"
+                alt="Acordia piano keys highlighting the notes of a chord"
+            /></a>
+          </article>
+        </section>
+      </section>
+      <section id="about" class="wrap">
+        <h2>About me</h2>
+        <div>
+          <p>
+            I’m Agostina. I’m interested in what people notice, remember and do
+            next.
+          </p>
+          <p>
+            Studying psychology made me curious about attention, memory and how
+            people learn to use digital systems. That curiosity guides what I
+            keep visible, what I ask someone to remember and how an interface
+            responds to an action.
+          </p>
+          <p>
+            I work across product design, UX engineering and creative
+            development. My frontend practice centers on React, React Native and
+            TypeScript, with a focus on accessible interactions, maintainable
+            components and automated testing.
+          </p>
+        </div>
+      </section>
+    </main>
+    <footer id="contact" class="wrap">
+      <a href="https://github.com/Agosdev">Contact · GitHub @Agosdev ↗</a
+      ><a href="#top">Back to top ↑</a>
+    </footer>
+  </body>
+</html>
